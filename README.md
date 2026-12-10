@@ -34,7 +34,11 @@ No account needed, just click the file name and it downloads.
 ## How to install
 
 **Windows:** right-click the `.ttf` file -> *Install*.
-**Mac:** double-click the `.ttf` file -> *Install Font*.
+Alternative: open Settings → Personalization → Fonts, then drag the .ttf file into the box at the top.
+
+**Mac:** double-click the `.ttf` file -> *Install Font* (This opens Font Book and adds it to your account).
+Alternative: open Font Book (Applications, or Spotlight search) → File → Add Fonts to Current User… → pick the .ttf. You can also drag the file onto the Font Book window.
+
 **Phone / Canva / Google Docs:** upload the `.ttf` wherever the app lets you add custom fonts.
 
 ## How to use it on a website
