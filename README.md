@@ -65,7 +65,7 @@ Change the `url(...)` to wherever you put the file.
 
 Free to use, including for commercial stuff, under the [SIL Open Font License 1.1](LICENSE). You can use it, share it and change it, but you can't sell the font file by itself.
 
-Copyright (c) 2026, [YOUR NAME]
+Copyright (c) 2026, moctale-xd
 
 ## Made by
 
