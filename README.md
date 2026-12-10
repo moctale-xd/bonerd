@@ -4,6 +4,8 @@ A free skeleton font where every letter, number and symbol is made out of bones,
 
 It took me around 9 hours ( I know it sounds absurd for just fonts but it was my first time so I had to lock in and not ruin it ) to put the whole thing together including the hand-drawn sketch and online vectorization, so I hope you like it.
 
+Imp - Do not use BOLD feature for this font because the letters are highly detailed and if you do use it, they'll look like ass. So, please don't...
+
 ![Bone Alphabet preview](preview.png)
 
 ## Download
