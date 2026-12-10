@@ -1,8 +1,8 @@
-# Bone Alphabet 🦴
+# Bonerd🦴
 
-A free skeleton font where every letter, number and symbol is made out of bones, spines, ribcages and skulls.
+A free skeleton font where every letter, number and symbol is made out of bones, spines, ribcages and skulls and some creative freedoms.
 
-It took me around 5 hours to put the whole thing together, so I hope you like it.
+It took me around 9 hours ( I know it sounds absurd for just fonts but it was my first time so I had to lock in and not ruin it ) to put the whole thing together including the hand-drawn sketch and online vectorization, so I hope you like it.
 
 ![Bone Alphabet preview](preview.png)
 
@@ -10,8 +10,8 @@ It took me around 5 hours to put the whole thing together, so I hope you like it
 
 Go to the **[Releases page](../../releases/latest)** and grab:
 
-- `BoneAlphabet-Regular.ttf` - for installing on your computer (Word, Photoshop, Canva, etc.)
-- `BoneAlphabet-Regular.woff2` - for using on a website
+- `BonerdAlphabet-Regular.ttf` - for installing on your computer (Word, Photoshop, Canva, etc.)
+- `BonerdAlphabet-Regular.woff2` - for using on a website
 
 No account needed, just click the file name and it downloads.
 
@@ -24,10 +24,10 @@ No account needed, just click the file name and it downloads.
 
 ## Things to know
 
-- Lowercase letters are the same height as capitals (that's how I drew them), so it works best for titles, posters and short text, not long paragraphs.
-- Some letters are way more detailed than others (O, Q, S, the ribcage ones), so they look better big.
-- No accented letters (é, ñ, ü) and no `&` yet. Maybe later.
-- Spacing is basic and there's no kerning, so a few letter pairs might look a bit off.
+- Lowercase letters are the same height as capitals ( that's just how I drew them ), so it works best for titles, posters and short text, not long paragraphs.
+- Some letters are way more detailed than others ( O, Q, S, the ribcage ones ), so they look better big.
+- No accented letters (é, ñ, ü) and no `&` yet. Maybe later ( if so ever ).
+- Spacing is basic and there's no kerning, so a few letter pairs might look a bit off but it's fine.
 
 ## How to install
 
@@ -41,8 +41,8 @@ Put the `.woff2` file on your site and add this to your CSS:
 
 ```css
 @font-face {
-  font-family: "Bone Alphabet";
-  src: url("BoneAlphabet-Regular.woff2") format("woff2");
+  font-family: "Bonerd Alphabet";
+  src: url("BonerdAlphabet-Regular.woff2") format("woff2");
   font-weight: normal;
   font-style: normal;
   font-display: swap;
@@ -63,4 +63,4 @@ Copyright (c) 2026, [YOUR NAME]
 
 ## Made by
 
-[YOUR NAME] - if you use it somewhere cool, send me a link, I'd love to see it!
+Suri aka moctale-xd on git - if you use it somewhere cool, send me a link, I'd love to see it!
